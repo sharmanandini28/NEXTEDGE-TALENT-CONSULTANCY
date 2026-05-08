@@ -3,7 +3,7 @@
 import { cn } from "@/lib/utils"
 import { IndianRupee, Gift, Percent, Info } from "lucide-react"
 
-export type FeeType = "free" | "fixed" | "percentage" | "partner"
+export type FeeType = "free" | "fixed" | "flat" | "percentage" | "slab" | "partner"
 
 interface FeeBadgeProps {
   type: FeeType
@@ -20,7 +20,15 @@ const feeConfig: Record<FeeType, { icon: typeof IndianRupee; className: string }
     icon: IndianRupee,
     className: "bg-accent/10 text-accent border-accent/20"
   },
+  flat: {
+    icon: IndianRupee,
+    className: "bg-accent/10 text-accent border-accent/20"
+  },
   percentage: {
+    icon: Percent,
+    className: "bg-primary/10 text-primary border-primary/20"
+  },
+  slab: {
     icon: Percent,
     className: "bg-primary/10 text-primary border-primary/20"
   },
@@ -33,7 +41,9 @@ const feeConfig: Record<FeeType, { icon: typeof IndianRupee; className: string }
 const feeLabels: Record<FeeType, (amount?: string) => string> = {
   free: () => "Free",
   fixed: (amount) => amount || "Fee after joining",
+  flat: (amount) => amount || "Fee after joining",
   percentage: (amount) => amount || "% CTC after offer",
+  slab: (amount) => amount || "Slab fee after offer",
   partner: () => "Partner fee disclosed"
 }
 

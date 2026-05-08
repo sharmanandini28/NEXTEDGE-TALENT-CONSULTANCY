@@ -142,6 +142,7 @@ export default function RegisterPage() {
                     </Button>
                   </CardContent>
                 </Card>
+                </Link>
               </div>
 
               <p className="text-center mt-8 text-muted-foreground">

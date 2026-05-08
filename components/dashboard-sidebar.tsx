@@ -52,8 +52,6 @@ const employerNavItems: SidebarItem[] = [
   { label: "Submit Job", href: "/employer/jobs/new", icon: Plus },
   { label: "My Jobs", href: "/employer/jobs", icon: Briefcase, badge: "5" },
   { label: "Candidates", href: "/employer/candidates", icon: Users, badge: "2" },
-  { label: "Interviews", href: "/employer/interviews", icon: Calendar },
-  { label: "Company Profile", href: "/employer/profile", icon: Building2 },
   { label: "Support", href: "/contact", icon: HelpCircle },
 ]
 
@@ -61,12 +59,7 @@ const adminNavItems: SidebarItem[] = [
   { label: "Dashboard", href: "/admin/dashboard", icon: LayoutDashboard },
   { label: "Pending Jobs", href: "/admin/jobs/pending", icon: ClipboardList, badge: "8" },
   { label: "Applications", href: "/admin/applications", icon: FileText, badge: "12" },
-  { label: "Candidates", href: "/admin/candidates", icon: Users },
-  { label: "Employers", href: "/admin/employers", icon: Building2 },
-  { label: "Payments", href: "/admin/payments", icon: CreditCard },
-  { label: "Agreements", href: "/admin/agreements", icon: FileCheck },
-  { label: "Legal Pages", href: "/admin/legal", icon: Shield },
-  { label: "Audit Logs", href: "/admin/audit", icon: History },
+  { label: "Support", href: "/contact", icon: HelpCircle },
 ]
 
 interface DashboardSidebarProps {
