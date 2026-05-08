@@ -60,9 +60,9 @@ export default function RegisterPage() {
 
               <div className="grid gap-8 md:grid-cols-2">
                 {/* Candidate Card */}
+                <Link href="/register/candidate">
                 <Card
                   className="relative cursor-pointer border-border/60 hover:border-primary/50 transition-all hover:shadow-lg group"
-                  onClick={() => setSelectedRole("candidate")}
                 >
                   <div className="absolute -top-3 left-1/2 -translate-x-1/2">
                     <span className="inline-flex items-center gap-1 rounded-full bg-primary px-3 py-1 text-xs font-semibold text-primary-foreground">
@@ -103,11 +103,12 @@ export default function RegisterPage() {
                     </Button>
                   </CardContent>
                 </Card>
+                </Link>
 
                 {/* Employer Card */}
+                <Link href="/register/employer">
                 <Card
                   className="cursor-pointer border-border/60 hover:border-primary/50 transition-all hover:shadow-lg group"
-                  onClick={() => setSelectedRole("employer")}
                 >
                   <CardHeader className="text-center pb-2 pt-8">
                     <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 group-hover:bg-primary/20 transition-colors">
