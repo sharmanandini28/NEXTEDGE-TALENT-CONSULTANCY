@@ -1,4 +1,3 @@
-import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 import { Card, CardContent } from "@/components/ui/card"
 import {
@@ -76,8 +75,6 @@ const stats = [
 export default function AboutPage() {
   return (
     <div className="min-h-screen bg-background">
-      <Navbar />
-
       <main>
         {/* Hero Section */}
         <section className="border-b border-border bg-gradient-to-b from-muted/30 to-background py-16 md:py-24">

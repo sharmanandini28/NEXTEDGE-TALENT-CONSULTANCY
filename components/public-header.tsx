@@ -16,12 +16,12 @@ export function PublicHeader() {
   const pathname = usePathname()
   const [isOpen, setIsOpen] = useState(false)
 
-  // List of public routes
-  const publicRoutes = ["/", "/jobs", "/pricing", "/for-employers", "/about", "/contact"]
-  const isPublicPage = publicRoutes.includes(pathname)
+  // Don't show header on dashboard pages
+  const isDashboardPage = pathname.startsWith("/candidate") || 
+                         pathname.startsWith("/employer") || 
+                         pathname.startsWith("/admin")
 
-  // Don't show header on auth pages or dashboard pages
-  if (!isPublicPage || pathname.startsWith("/candidate") || pathname.startsWith("/employer") || pathname.startsWith("/admin")) {
+  if (isDashboardPage) {
     return null
   }
 

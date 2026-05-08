@@ -1,4 +1,3 @@
-import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
@@ -77,8 +76,6 @@ const benefits = [
 export default function ForEmployersPage() {
   return (
     <div className="min-h-screen bg-background">
-      <Navbar />
-
       <main>
         {/* Hero Section */}
         <section className="relative overflow-hidden border-b border-border bg-primary py-20 md:py-28">

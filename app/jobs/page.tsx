@@ -1,7 +1,6 @@
 "use client"
 
 import { useState } from "react"
-import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 import { JobCard } from "@/components/job-card"
 import { FilterSidebar } from "@/components/filter-sidebar"
@@ -137,8 +136,6 @@ export default function JobsPage() {
 
   return (
     <div className="min-h-screen bg-background">
-      <Navbar />
-
       <main className="container mx-auto px-4 py-8 md:px-6">
         {/* Page Header */}
         <div className="mb-8">

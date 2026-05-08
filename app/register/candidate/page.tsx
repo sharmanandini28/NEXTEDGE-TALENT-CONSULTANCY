@@ -54,28 +54,6 @@ export default function CandidateRegistrationPage() {
 
   return (
     <div className="min-h-screen bg-background">
-      {/* Header */}
-      <header className="border-b border-border/50 bg-background/95 backdrop-blur">
-        <div className="container mx-auto px-4 py-4">
-          <div className="flex items-center justify-between">
-            <Link href="/" className="flex items-center gap-2">
-              <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
-                <span className="text-primary-foreground font-bold text-sm">NE</span>
-              </div>
-              <div>
-                <span className="font-bold text-foreground text-sm">NEXTEDGE</span>
-                <span className="text-[10px] text-muted-foreground block -mt-0.5">
-                  TALENT CONSULTANCY
-                </span>
-              </div>
-            </Link>
-            <Button variant="ghost" size="sm" asChild>
-              <Link href="/login">Already registered? Login</Link>
-            </Button>
-          </div>
-        </div>
-      </header>
-
       <main className="container mx-auto px-4 py-8 max-w-4xl">
         {/* Progress Stepper */}
         <div className="mb-8">

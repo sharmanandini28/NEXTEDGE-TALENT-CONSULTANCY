@@ -1,4 +1,3 @@
-import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 import { PricingCard } from "@/components/pricing-card"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
@@ -87,8 +86,6 @@ const pricingFaqs = [
 export default function PricingPage() {
   return (
     <div className="min-h-screen bg-background">
-      <Navbar />
-
       <main>
         {/* Hero Section */}
         <section className="border-b border-border bg-gradient-to-b from-muted/30 to-background py-16 md:py-24">

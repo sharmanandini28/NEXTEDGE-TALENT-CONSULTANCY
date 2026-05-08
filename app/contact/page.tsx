@@ -1,4 +1,3 @@
-import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 import { ContactForm } from "@/components/contact-form"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
@@ -101,8 +100,6 @@ const quickFaqs = [
 export default function ContactPage() {
   return (
     <div className="min-h-screen bg-background">
-      <Navbar />
-
       <main>
         {/* Header */}
         <section className="border-b border-border bg-gradient-to-b from-muted/30 to-background py-16 md:py-20">

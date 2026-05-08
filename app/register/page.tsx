@@ -2,7 +2,6 @@
 
 import { useState } from "react"
 import Link from "next/link"
-import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
@@ -42,8 +41,6 @@ export default function RegisterPage() {
 
   return (
     <div className="min-h-screen bg-background">
-      <Navbar />
-
       <main className="py-12 md:py-20">
         <div className="container mx-auto px-4 md:px-6">
           {selectedRole === "choice" ? (
